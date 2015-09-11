@@ -1,3 +1,2 @@
-[Lynda.com](http://www.lynda.com/)
-
+[Google](http://google.com/)
 [Youtube](http://www.youtube.com/)
